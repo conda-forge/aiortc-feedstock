@@ -1,4 +1,4 @@
-{% set version = "1.17.2" %}
+{% set version = "1.18.0" %}
 
 package:
   name: aiortc
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/aiortc/aiortc-{{ version }}.tar.gz
-  sha256: f452e235c49acb3dceaf264d58a6076699221dbcf973764ec180d527f3843291
+  sha256: 7697707ec6acf266ac34c862d4bcb0e12868e5f115e836586ae85547ff77264b
 
 build:
   noarch: python
